@@ -7,7 +7,7 @@
 | Item | Status | Since |
 |---|---|---|
 | IDEaS HTML coverage | Partially repaired 2026-10-13: CanadaBuys IDEaS listing parses (real capture, byte-pinned fixture); canada.ca program pages still fetch-blocked from the capture network (zero bytes at 15s/25s/60s); configured awards URL is a verified 404 and stays visibly skipped | 2026-10-04 |
-| Classifier precision | No human labels yet; precision@10 unmeasured. Labeling sheet generated 2026-10-13 from a fresh capture (seed 7, 720 rows) and staged for human labeling | 2026-10-04 |
+| Classifier precision | Measured 2026-10-14 against MACHINE labels (blind dual pass, adjudicated by the rubric's conservative rule; not human ground truth): zero confirmed fits in the 720-row sample; the classifier's 14 positive predictions were all judged no-fit, so precision@10 is formally insufficient-labels. Human labels still outstanding; the EP-AEC pattern's certification-language false alarms are recorded for lens redesign | 2026-10-04 |
 | Financial EV validation | Scores are heuristic; no outcome ledger behind them | 2026-10-04 |
 | DNS TOCTOU (transport residual) | The SSRF guard resolves at validation time and the client resolves again at connect time; a hostile DNS path can rebind between the two. Named, not eliminated | 2026-10-13 |
 
